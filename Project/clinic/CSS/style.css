@@ -40,7 +40,32 @@ body {
 #contact:hover {
     text-decoration: underline;
 }
+.social-links {
+    /* border: 1px solid black; */
+    margin-left: 1050px;
+    width: 200px;
+    margin-top: -27px;
 
+    .twitter {
+        margin-right: 10px;
+        color: rgb(199, 194, 194);
+
+    }
+
+    .facebook {
+        margin-right: 10px;
+        color: rgb(199, 194, 194);
+    }
+
+    .instagram {
+        margin-right: 10px;
+        color: rgb(199, 194, 194);
+    }
+
+    .linkedin {
+        color: rgb(199, 194, 194);
+    }
+}
 header {
     display: flex;
     justify-content: space-between;
@@ -1300,32 +1325,7 @@ border-bottom-color: #05f08a; */
     }
 }
 
-.social-links {
-    /* border: 1px solid black; */
-    margin-left: 1050px;
-    width: 200px;
-    margin-top: -27px;
 
-    .twitter {
-        margin-right: 10px;
-        color: rgb(199, 194, 194);
-
-    }
-
-    .facebook {
-        margin-right: 10px;
-        color: rgb(199, 194, 194);
-    }
-
-    .instagram {
-        margin-right: 10px;
-        color: rgb(199, 194, 194);
-    }
-
-    .linkedin {
-        color: rgb(199, 194, 194);
-    }
-}
 
 .departments-section4 {
     margin-top: 60px;
