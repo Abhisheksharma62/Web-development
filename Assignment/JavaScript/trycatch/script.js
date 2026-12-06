@@ -27,6 +27,6 @@ for (let marks of testMarks) {
 
     } finally {
         console.log("Marks checking completed.");
-        console.log("-------------------------");
+       
     }
 }
