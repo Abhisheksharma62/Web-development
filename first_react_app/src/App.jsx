@@ -4,8 +4,10 @@ function App() {
  
 return (
    <>
-<div className="bg-sky-50">My first react app</div>
+<div className="bg-[#EB45FF]">My first react app</div>
 <Welcome/>
+<br />
+<Student/>
    </>
 );
  
