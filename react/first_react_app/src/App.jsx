@@ -1,5 +1,5 @@
 import Welcome from "./components/Welcome"
-import Welcome from "./components/Student"
+import Student from "./components/Student"
 function App() {
  
 return (

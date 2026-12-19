@@ -1,7 +1,7 @@
-import userImg from "../assets/userImage.avif";
-import StudentMarks from "./Student/StudentMarks";
-import StudentPhoto from "./Student/StudentPhoto";
-import StudentPresonalDetials from "./Student/StudentPresonalDetails";
+// import userImg from "../assets/userImage.avif";
+// import StudentMarks from "./Student/StudentMarks";
+// import StudentPhoto from "./Student/StudentPhoto";
+// import StudentPresonalDetials from "./Student/StudentPresonalDetails";
 
 function Student() {
   let fee = 5000;
@@ -18,7 +18,7 @@ function Student() {
         <p>Name : Student Name</p>
         <p>Course : WebDevlopment</p>
         <p>Institute : RST</p>
-        <img src={userImg} alt="" />
+        {/* <img src={userImg} alt="" /> */}
 
         <p>fee: {fee * months} </p>
 
