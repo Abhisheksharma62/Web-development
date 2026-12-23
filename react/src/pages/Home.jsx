@@ -1,41 +1,20 @@
-// import Product from "../components/Product";
-
-// const Home = () => {
-
-//    function selectproduct(productName) {
-//      console.log(productName);
-//    }
-
-
-
-
-//     return (
-//         <> 
-//          <div>Home</div>
-//           <Product selectproduct = {selectproduct} pdtName="Laptop" />
-//            <Product selectproduct = {selectproduct} pdtName="Mobile" />
-//         </>
-//     );
-// };
-
-// export default Home;
-
 import Product from "../components/Product";
 
 const Home = () => {
+  function selectedProduct(productName) {
+    console.log(productName);
+  }
 
-    function selectProduct(productName) {
-        console.log(productName);
-    }
-
-    return (
-        <>
-            <h1>Home Page</h1>
-
-            <Product selectProduct={selectProduct} pdtName="Laptop" />
-            <Product selectProduct={selectProduct} pdtName="Mobile" />
-        </>
-    );
+  return (
+    <>
+      <div>Home</div>
+      <div className="flex justify-between">
+        <Product selectProduct={selectedProduct} pdtName="Laptop" />
+        <Product selectProduct={selectedProduct} pdtName="Mobile" />
+        <Product selectProduct={selectedProduct} pdtName="TV" />
+      </div>
+    </>
+  );
 };
 
 export default Home;

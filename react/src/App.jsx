@@ -1,11 +1,18 @@
+import Header from "./components/Header";
+import Register from "./components/Register";
+import Student from "./components/Student";
 import Home from "./pages/Home";
 
-function App() {
-    return (
-        <>
-            <Home />
-        </>
-    );
-}
+const App = () => {
+  return (
+    <>
+      <div>App</div>
+      <Header />
+      <Register />
+      <Home />
+      <Student />
+    </>
+  );
+};
 
 export default App;
