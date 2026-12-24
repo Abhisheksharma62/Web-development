@@ -25,7 +25,7 @@ const Register = () => {
         <div className="w-md h-max p-4 rounded border shadow">
           <h1 className="text-center text-2xl font-bold uppercase">Register</h1>
 
-          <form onSubmit={handleSubmit} className="grid gap-3 mt-10">
+          <form onSubmit={handleSubmit} className="grid gap-3 mt-10 ">
             <input
               type="text"
               name="userName"
