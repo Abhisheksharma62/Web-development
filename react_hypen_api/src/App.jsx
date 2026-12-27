@@ -3,6 +3,7 @@ import Header from "./components/Header";
 import Home from "./pages/Home";
 import Products from "./pages/Products";
 import AddProduct from "./pages/AddProduct";
+import Footer from "./components/Footer";
 
 const App = () => {
   return (
@@ -15,6 +16,8 @@ const App = () => {
           <Route path="/products" element={<Products />} />
           <Route path="/add-product" element={<AddProduct />} />
         </Routes>
+
+        <Footer/>
       </BrowserRouter>
     </>
   );
